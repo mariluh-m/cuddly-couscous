@@ -6,7 +6,7 @@ int main()
     
     do{
     printf("\n===== PARTICIPANTES =====\n");
-    printf("1 - Cadastrar times\n");
+    printf("1 - Cadastrar jogadores\n");
     printf("2 - Cadastro de jogos\n");
     printf("3 - Listagem dos registros\n");
     printf("4 - Alterar Registros\n");
