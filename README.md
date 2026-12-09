@@ -61,26 +61,26 @@ Jogo
 Os arquivos são lidos quando o programa inicia e atualizados ao escolher salvar ou sair.
 
 ## Regras de negócio implementadas
-Existem duas equipes: equipe 1 e equipe 2.
-Cada equipe pode ter no máximo quatro participantes ativos.
-O sistema permite cadastrar até oito participantes ativos.
-São permitidas até quatro partidas ativas.
-Cada partida relaciona um participante da equipe 1 e um da equipe 2.
-Um participante não pode aparecer em mais de uma partida ativa.
-Os resultados são informados em gramas e não podem ser negativos.
-A classificação soma os gramas das partidas cadastradas.
-O resultado só é declarado final quando existem quatro partidas ativas.
-Ao excluir uma partida, os participantes daquela partida ficam disponíveis novamente.
-Não é permitido excluir um participante que esteja associado a uma partida ativa.
-Os IDs são incrementais e não são reutilizados durante o funcionamento normal do programa.
+1- Existem duas equipes: equipe 1 e equipe 2.
+2- Cada equipe pode ter no máximo quatro participantes ativos.
+3- O sistema permite cadastrar até oito participantes ativos.
+4- São permitidas até quatro partidas ativas.
+5- Cada partida relaciona um participante da equipe 1 e um da equipe 2.
+6- Um participante não pode aparecer em mais de uma partida ativa.
+7- Os resultados são informados em gramas e não podem ser negativos.
+8- A classificação soma os gramas das partidas cadastradas.
+9- O resultado só é declarado final quando existem quatro partidas ativas.
+10- Ao excluir uma partida, os participantes daquela partida ficam disponíveis novamente.
+11- Não é permitido excluir um participante que esteja associado a uma partida ativa.
+12- Os IDs são incrementais e não são reutilizados durante o funcionamento normal do programa.
 
 ## Principais decisões tomadas durante o desenvolvimento
-A duração de cada partida é de dez minutos. O tempo é controlado pelo organizador; o sistema registra os resultados informados após a disputa, mas não possui cronômetro automático.
-O resultado da equipe corresponde à quantidade de gramas descascada pelo participante daquela equipe na partida.
-Foram usados arquivos de texto em vez de banco de dados, conforme a proposta.
-As funções foram separadas em módulos para facilitar a manutenção.
-O módulo `entrada` centraliza a leitura e a validação de dados.
-Os arquivos de dados de exemplo incluídos no repositório podem ser substituídos pelos dados reais da competição.
+1- A duração de cada partida é de dez minutos. O tempo é controlado pelo organizador; o sistema registra os resultados informados após a disputa, mas não possui cronômetro automático.
+2- O resultado da equipe corresponde à quantidade de gramas descascada pelo participante daquela equipe na partida.
+3- Foram usados arquivos de texto em vez de banco de dados, conforme a proposta.
+4- As funções foram separadas em módulos para facilitar a manutenção.
+5- O módulo `entrada` centraliza a leitura e a validação de dados.
+6- Os arquivos de dados de exemplo incluídos no repositório podem ser substituídos pelos dados reais da competição.
 
 ## Registro do uso de ferramentas de IA
 Foi utilizado o ChatGPT (OpenAI) como ferramenta de apoio para estruturar o projeto, auxiliar na elaboração e revisão do código, identificar possíveis erros e organizar a documentação. O código deve ser revisado, compreendido, adaptado e testado pelo(a) estudante antes da entrega.
