@@ -23,16 +23,17 @@ competicao.exe
 ```
 
 ## Módulos do projeto
-Arquivo	Responsabilidade
-`main.c`	Menu principal e chamadas das funções
-`participantes.h`	Struct `Participante`, constantes e protótipos
-`participantes.c`	Cadastro, listagem, busca, alteração e exclusão de participantes
-`jogos.h`	Struct `Jogo`, constantes e protótipos
-`jogos.c`	Cadastro, listagem, busca, alteração, exclusão e classificação das partidas
-`arquivos.h`	Protótipos de salvamento e carregamento
-`arquivos.c`	Leitura e gravação dos arquivos de texto
-`entrada.h`	Protótipos das funções de leitura
-`entrada.c`	Leitura e validação de textos, inteiros e valores não negativos
+| Arquivo | Responsabilidade |
+|---------|------------------|
+| main.c | Menu principal e fluxo do programa |
+| participantes.h | Struct `Participante`, constantes e protótipos |
+| participantes.c | Cadastro, listagem, busca, alteração e exclusão de participantes |
+| jogos.h | Struct `Jogo`, constantes e protótipos|		
+| jogos.c | Cadastro, listagem, busca, alteração, exclusão e classificação das partidas |
+| arquivos.h | Protótipos de salvamento e carregamento |
+| arquivos.c| Leitura e gravação dos arquivos de texto |
+| entrada.h | Protótipos das funções de leitura |
+| entrada.c | Leitura e validação de textos, inteiros e valores não negativos |
 
 ## Principais structs utilizadas
 Participante:
